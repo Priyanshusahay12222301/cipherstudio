@@ -1,0 +1,217 @@
+/* CodeEditor.css */
+.code-editor {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  border-right: 1px solid #e1e5e9;
+}
+
+.editor-header {
+  border-bottom: 1px solid #e1e5e9;
+  background-color: #f8f9fa;
+  padding: 0;
+}
+
+.file-tabs {
+  display: flex;
+  align-items: center;
+  min-height: 40px;
+}
+
+.tab {
+  display: flex;
+  align-items: center;
+  padding: 8px 16px;
+  background-color: transparent;
+  border-right: 1px solid #e1e5e9;
+  cursor: pointer;
+  font-size: 13px;
+  color: #666;
+  transition: background-color 0.2s ease;
+  gap: 6px;
+  max-width: 200px;
+}
+
+.tab.active {
+  background-color: #ffffff;
+  color: #333;
+  border-bottom: 2px solid #007acc;
+  position: relative;
+}
+
+.tab:hover {
+  background-color: #ffffff;
+  color: #333;
+}
+
+.tab-icon {
+  font-size: 12px;
+}
+
+.tab-name {
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.editor-content {
+  flex: 1;
+  overflow: hidden;
+}
+
+/* No file selected state */
+.no-file-selected {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  text-align: center;
+  background-color: #fafbfc;
+}
+
+.no-file-selected h3 {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 16px;
+}
+
+.no-file-selected p {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 32px;
+  max-width: 400px;
+}
+
+.tips {
+  background-color: #ffffff;
+  border: 2px solid #e1e5e9;
+  border-radius: 8px;
+  padding: 24px;
+  max-width: 500px;
+  text-align: left;
+}
+
+.tips h4 {
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 16px;
+}
+
+.tips ul {
+  list-style: none;
+  padding: 0;
+}
+
+.tips li {
+  padding: 8px 0;
+  color: #555;
+  font-size: 14px;
+  position: relative;
+  padding-left: 20px;
+}
+
+.tips li::before {
+  content: "→";
+  position: absolute;
+  left: 0;
+  color: #007acc;
+  font-weight: bold;
+}
+
+.loading-editor {
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #fafbfc;
+  color: #666;
+  font-size: 16px;
+}
+
+/* Dark Theme Styles */
+body.dark .code-editor {
+  background-color: #1e1e1e;
+  border-right-color: #3e3e42;
+}
+
+body.dark .editor-header {
+  background-color: #2d2d30;
+  border-bottom-color: #3e3e42;
+}
+
+body.dark .tab {
+  color: #cccccc;
+  border-right-color: #3e3e42;
+}
+
+body.dark .tab.active {
+  background-color: #1e1e1e;
+  color: #ffffff;
+  border-bottom-color: #4fc3f7;
+}
+
+body.dark .tab:hover {
+  background-color: #3e3e42;
+  color: #ffffff;
+}
+
+body.dark .no-file-selected {
+  background-color: #1e1e1e;
+}
+
+body.dark .no-file-selected h3 {
+  color: #ffffff;
+}
+
+body.dark .no-file-selected p {
+  color: #cccccc;
+}
+
+body.dark .tips {
+  background-color: #2d2d30;
+  border-color: #3e3e42;
+}
+
+body.dark .tips h4 {
+  color: #ffffff;
+}
+
+body.dark .tips li {
+  color: #cccccc;
+}
+
+body.dark .tips li::before {
+  color: #4fc3f7;
+}
+
+body.dark .loading-editor {
+  background-color: #1e1e1e;
+  color: #cccccc;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .no-file-selected {
+    padding: 20px;
+  }
+  
+  .no-file-selected h3 {
+    font-size: 20px;
+  }
+  
+  .no-file-selected p {
+    font-size: 14px;
+  }
+  
+  .tips {
+    padding: 16px;
+  }
+  
+  .tab {
+    padding: 12px;
+    font-size: 14px;
+  }
+}
